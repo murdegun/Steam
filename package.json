@@ -1,0 +1,10 @@
+{
+  "name": "steam-booster",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "steam-user": "^4.28.0",
+    "telegraf": "^4.16.3"
+  }
+}
+
